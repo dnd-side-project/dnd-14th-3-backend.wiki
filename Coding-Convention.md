@@ -61,15 +61,15 @@ max_line_length = 120
 - REST 리소스 간에는 연관 관계가 있을 수 있고, 이런 경우 다음과 같은 표현 방법으로 사용한다.
 
 ```http
-    /리소스명/리소스 ID/관계가 있는 다른 리소스명
+/리소스명/리소스 ID/관계가 있는 다른 리소스명
 
-    ex)    GET : /users/{userid}/devices (일반적으로 소유 ‘has’의 관계를 표현할 때)
+ex)    GET : /users/{userid}/devices (일반적으로 소유 ‘has’의 관계를 표현할 때)
 ```
 
 - 만약 관계명이 복잡하다면 이를 서브 리소스에 명시적으로 표현하는 방법이 있다. - 예를 들어 사용자가 '좋아하는' 디바이스 목록을 표현해야 할 경우 다음과 같은 형태로 사용한다.
 
 ```http
-        GET : /users/{userid}/likes/devices (관계명이 애매하거나 구체적 표현이 필요할 때)
+GET : /users/{userid}/likes/devices (관계명이 애매하거나 구체적 표현이 필요할 때)
 ```
 
 - 참고 : [NHN-REST API 제대로 알고 사용하기](https://meetup.nhncloud.com/posts/92)
