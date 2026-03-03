@@ -44,8 +44,10 @@ max_line_length = 120
 협업 시 다른 운영체제 사용 시 `new-line` 적용 관련해 git 설정이 필요하다.
 
 - 아래와 같이 설정해 운영체제 차이에 따른 문제를 해결한다.
-  ![git-newline-config]![git-newline-config]
-  [git-newline-check][git-newline-check]
+
+  ![git-newline-config][git-newline-config]
+  ![git-newline-check][git-newline-check]
+
 - 참고 :
   [git-newline-reference][git-newline-reference]
 
