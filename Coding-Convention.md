@@ -77,7 +77,7 @@ GET : /users/{userid}/likes/devices (관계명이 애매하거나 구체적 표�
 ### Param naming
 
 - Request Param naming은 `camel case` 로 통일한다.
-- 참고 : [REQUEST_PARAM][REQUEST_PARAM]
+- 참고 : [Spring MVC - @RequestParam Annotation][REQUEST_PARAM]
 
 <!-- images & url -->
 
