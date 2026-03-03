@@ -8,8 +8,15 @@
 - [일정 관리](#)
 - [디자인](#)
 
-# 개발
+## 규칙
 
-- [🧑‍💻 Coding Convention](Coding-Convention.md)
+- [🧑‍💻 Coding Convention][CODING_CONVENTION]
+
+## 개발
+
 - [API 명세서](#)
 - [트러블 슈팅](#)
+
+<!--  -->
+
+[CODING_CONVENTION]: https://github.com/dnd-side-project/dnd-14th-3-backend/wiki/Coding-Convention
