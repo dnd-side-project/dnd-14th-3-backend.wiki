@@ -10,12 +10,6 @@
 
 <br/>
 
-## Figma
-
-- [피그마][FIGMA]
-
-<br/>
-
 ## Design System
 
 ### Color
@@ -40,9 +34,75 @@
 
 ![Components][COMPONENT]
 
+## 발표 장표
+
+### 1
+
+![1][1]
+
+### 2
+
+![2][2]
+
+### 3
+
+![3][3]
+
+### 4
+
+![4][4]
+
+### 5
+
+![5][5]
+
+### 6
+
+![6][6]
+
+### 7
+
+![7][7]
+
+### 8
+
+![8][8]
+
+### 9
+
+![9][9]
+
+### 10
+
+![10][10]
+
+### 11
+
+![11][11]
+
+### 12
+
+![12][12]
+
+### 13
+
+![13][13]
+
 <!-- Image -->
 
 [TYPOGRAPHY]: images/design/Typography.png
 [COLOR]: images/design/Color.png
 [COMPONENT]: images/design/Component.png
-[FIGMA]: https://www.figma.com/design/z8WjEo3rhBbmTzGszMvlJz/DND3%EC%A1%B0?node-id=110-60&p=f&t=LRuyQFHeqfvqSmUF-0
+[1]: images/design/1.png
+[2]: images/design/2.png
+[3]: images/design/3.png
+[4]: images/design/4.png
+[5]: images/design/5.png
+[6]: images/design/6.png
+[7]: images/design/7.png
+[8]: images/design/8.png
+[9]: images/design/9.png
+[10]: images/design/10.png
+[11]: images/design/11.png
+[12]: images/design/12.png
+[13]: images/design/13.png
