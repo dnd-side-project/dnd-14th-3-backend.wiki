@@ -1,4 +1,4 @@
-# 🌿 깃 브랜치 전략
+# 깃 브랜치 전략
 
 ## 🚀 Branch Strategy: GitHub Flow
 
