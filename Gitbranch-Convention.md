@@ -7,6 +7,8 @@
 
 참고 : [대표적인 브랜치 전략][BRANCH_STRATEGY]
 
+<br/>
+
 ## GitHub Flow를 선택한 이유
 
 우리 팀은 빠른 개발과 협업 효율을 위해 복잡한 Git Flow 대신 GitHub Flow를 사용합니다.
@@ -19,6 +21,8 @@
   - `main` 브랜치를 항상 배포 가능한 상태로 유지하여 자동화된 테스트 및 배포에 적합합니다.
 - **코드 리뷰 중심 협업**
   - Pull Request 기반 리뷰를 통해 코드 품질을 유지합니다.
+
+<br/>
 
 ## 핵심 원칙
 
@@ -41,11 +45,13 @@
    - 코드의 변경이 없더라도 스크린샷, 아이디어를 공유하고 싶을 때에도 개설합니다.
    - Draft PR 작업 중이던 브랜치를 빠르게 올려 소통할 수 있습니다.
 
+<br/>
+
 ## Workflow
 
 GitHub Flow는 다음의 6단계 원칙을 따릅니다.
 
-1. 브랜치 생성
+1. **브랜치 생성**
 
 `main → feature branch`
 
@@ -57,7 +63,7 @@ git pull origin main
 git checkout -b feat/login
 ```
 
-2. 기능 개발 및 커밋
+2. **기능 개발 및 커밋**
 
 작업 단위별로 의미 있는 커밋을 작성합니다.
 
@@ -66,24 +72,24 @@ feat: 로그인 API 구현
 fix: 카카오 OAuth redirect 오류 수정
 ```
 
-3. Pull Request 생성
+3. **Pull Request 생성**
 
 작업 진행 중이거나 완료되면 PR을 생성합니다.
 
 - Draft PR로 진행 상황 공유 가능
 - 코드 리뷰 요청
 
-4. 코드 리뷰 및 수정
+4. **코드 리뷰 및 수정**
 
 - 팀원들이 코드 리뷰 진행
 - 필요 시 추가 커밋 반영
 
-5. 테스트 및 병합
+5. **테스트 및 병합**
 
 - CI 테스트 통과
 - 리뷰 승인 후 main 브랜치로 병합
 
-6. 배포
+6. **배포**
 
 main 브랜치에 병합된 코드는 즉시 배포 대상이 됩니다.
 
@@ -96,6 +102,8 @@ Type/Description
 Type/Issue-Number
 Type/<Issue-Number>-<Description>
 ```
+
+<br/>
 
 ## 참고
 
