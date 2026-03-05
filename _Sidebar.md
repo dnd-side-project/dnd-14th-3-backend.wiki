@@ -18,3 +18,4 @@
 <!--  -->
 
 [CODING_CONVENTION]: https://github.com/dnd-side-project/dnd-14th-3-backend/wiki/Coding-Convention
+[GITBRANCH_CONVENTION]: https://github.com/dnd-side-project/dnd-14th-3-backend/wiki/Gitbranch-Convention
