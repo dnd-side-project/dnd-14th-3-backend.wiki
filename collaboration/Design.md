@@ -34,7 +34,7 @@
 
 <!-- Image -->
 
-[TYPOGRAPHY]: ../images/design/Typography.png
-[COLOR]: ../images/design/Color.png
-[COMPONENT]: ../images/design/Component.png
+[TYPOGRAPHY]: images/design/Typography.png
+[COLOR]: images/design/Color.png
+[COMPONENT]: images/design/Component.png
 [FIGMA]: https://www.figma.com/design/z8WjEo3rhBbmTzGszMvlJz/DND3%EC%A1%B0?node-id=110-60&p=f&t=LRuyQFHeqfvqSmUF-0
