@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 # 깃 브랜치 전략
 
 ## 🚀 Branch Strategy: GitHub Flow
