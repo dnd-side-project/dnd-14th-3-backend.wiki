@@ -8,10 +8,13 @@
 
 ---
 
+<br/>
+
 ## Figma
 
 - [피그마][FIGMA]
 
+<br/>
 ## Design System
 
 ### Color
@@ -20,11 +23,15 @@
 
 ![Color][COLOR]
 
+<br/>
+
 ### Typography
 
 서비스 전반에서 사용하는 폰트 스타일 가이드입니다.
 
 ![Typography][TYPOGRAPHY]
+
+<br/>
 
 ### Components
 
