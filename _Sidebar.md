@@ -3,8 +3,6 @@
 # 협업
 
 - [그라운드 룰](#)
-- [Git Convention](#)
-- [Code Convention](#)
 - [일정 관리](#)
 - [디자인](#)
 
