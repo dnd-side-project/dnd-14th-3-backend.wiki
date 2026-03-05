@@ -9,6 +9,7 @@
 ## 규칙
 
 - [🧑‍💻 Coding Convention][CODING_CONVENTION]
+- [Git Branch Strategy][GITBRANCH_CONVENTION]
 
 ## 개발
 
