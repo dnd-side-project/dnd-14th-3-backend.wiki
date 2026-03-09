@@ -85,14 +85,14 @@ api-docs.yaml
 
 ### `Match-request-count (근처 유저 수)`
 
-```json
+```bash
 event: match.request.waiting-count
 data: {"nearbyWaitingCount":12}
 ```
 
 ### `Match-Proposal (매칭 제안)`
 
-```json
+```bash
 event: match.proposal.created
 data: {
   "id": 12,
@@ -106,7 +106,7 @@ data: {
 
 ### `Match-Expire (매칭 만료)`
 
-```json
+```bash
 event: match.request.expired
 data: {
 	"userId": 12,
@@ -117,7 +117,7 @@ data: {
 
 ### `Match-Accept (매칭 수락)`
 
-```json
+```bash
 event: match.proposal.accepted
 data: {
   "id": 12,
@@ -131,7 +131,7 @@ data: {
 
 ### `Match-Reject (매칭 거절)`
 
-```json
+```bash
 event: match.proposal.rejected
 data: {
   "id": 12,
@@ -145,7 +145,7 @@ data: {
 
 ### `Match-Session (매칭 세션)`
 
-```json
+```bash
 event: match.session
 data: {
   "id": 12,
