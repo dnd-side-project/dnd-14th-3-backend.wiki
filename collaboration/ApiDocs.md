@@ -219,7 +219,10 @@ data: {
 - SSE / WebSocket 이벤트 명세를 별도 문서로 통합 관리
 - API 변경 이력 관리 방식 정리
 
+[API 명세 문서 자동화 개선][OpenAPI-Docs]
+
 <!-- Image & Link -->
 
 [Api-Import]: images/api/api-import.png
 [Api-Spec]: images/api/api-spec.png
+[OpenAPI-Docs]: https://github.com/dnd-side-project/dnd-14th-3-backend/wiki/OpenApi

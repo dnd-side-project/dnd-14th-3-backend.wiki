@@ -15,6 +15,7 @@
 ## 개발
 
 - [🛠 트러블 슈팅](#)
+- [📡 API 문서 운영 전략][OpenAPI-Docs]
 
 <!-- link -->
 
@@ -22,3 +23,4 @@
 [GITBRANCH_CONVENTION]: https://github.com/dnd-side-project/dnd-14th-3-backend/wiki/Gitbranch-Convention
 [DESIGN]: https://github.com/dnd-side-project/dnd-14th-3-backend/wiki/Design
 [ApiDocs]: https://github.com/dnd-side-project/dnd-14th-3-backend/wiki/ApiDocs
+[OpenAPI-Docs]: https://github.com/dnd-side-project/dnd-14th-3-backend/wiki/OpenApi
